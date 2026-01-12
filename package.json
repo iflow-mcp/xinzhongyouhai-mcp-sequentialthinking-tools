@@ -1,12 +1,12 @@
 {
-	"name": "mcp-sequentialthinking-tools",
+	"name": "@iflow-mcp/xinzhongyouhai-mcp-sequentialthinking-tools",
 	"version": "0.0.2",
 	"description": "MCP server for Sequential Thinking Tools",
 	"type": "module",
 	"main": "dist/index.js",
 	"types": "dist/index.d.ts",
 	"bin": {
-		"mcp-sequentialthinking-tools": "./dist/index.js"
+		"xinzhongyouhai-mcp-sequentialthinking-tools": "./dist/index.js"
 	},
 	"files": [
 		"dist",
